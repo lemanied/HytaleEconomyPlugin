@@ -1,0 +1,44 @@
+{
+  "uiTitle": "Kits",
+  "uiSubtitle": "Claim your kits!",
+  "kits": {
+    "starter": {
+      "name": "Starter Kit",
+      "description": "Essential wooden tools and basic supplies",
+      "permission": null,
+      "claimMode": "cooldown",
+      "cooldownSeconds": 86400,
+      "items": [
+        {
+          "itemId": "Tool_Pickaxe_Wood",
+          "amount": 1
+        },
+        {
+          "itemId": "Tool_Hatchet_Wood",
+          "amount": 1
+        },
+        {
+          "itemId": "Tool_Shovel_Wood",
+          "amount": 1
+        },
+        {
+          "itemId": "Weapon_Sword_Wood",
+          "amount": 1
+        },
+        {
+          "itemId": "Food_Bread",
+          "amount": 16
+        },
+        {
+          "itemId": "Item_Torch",
+          "amount": 32
+        },
+        {
+          "itemId": "Wood_Oak_Trunk_Full",
+          "amount": 16
+        }
+      ]
+    }
+  },
+  "maxStackBehavior": "split"
+}

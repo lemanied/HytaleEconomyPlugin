@@ -1,0 +1,8 @@
+{
+  "id": "HytaleHQ:AutoMessenger",
+  "version": "1.0.0",
+  "name": "Auto-Messenger",
+  "description": "Broadcasts periodic announcements to all players",
+  "authors": ["HytaleHQ"],
+  "main": "org.hytalehq.automessenger.AutoMessengerPlugin"
+}

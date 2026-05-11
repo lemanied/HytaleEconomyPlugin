@@ -1,0 +1,50 @@
+{
+  "version": "1.0.0",
+  "enabled": true,
+  "debugMode": false,
+  "intervals": {
+    "minSeconds": 30,
+    "maxSeconds": 30
+  },
+  "announcements": {
+    "discord": {
+      "enabled": true,
+      "messages": [
+        "&b[Discord] &fJoin our community: &9https://discord.gg/hytalehq",
+        "&b[Discord] &fChat with {online_players} players on Discord!",
+        "&b[Discord] &fStay updated! Join: &9https://discord.gg/hytalehq",
+        "&b[Discord] &fConnect with the community at &9https://discord.gg/hytalehq",
+        "&b[Discord] &fJoin our Discord server today! &9https://discord.gg/hytalehq"
+      ]
+    },
+    "store": {
+      "enabled": true,
+      "messages": [
+        "&e[Store] &fSupport the server: &6https://hytalehq.org/",
+        "&e[Store] &fCheck out ranks and perks: &6https://hytalehq.org/",
+        "&e[Store] &fVisit our store: &6https://hytalehq.org/",
+        "&e[Store] &fGet exclusive items at &6https://hytalehq.org/",
+        "&e[Store] &fSupport us and get rewards! &6https://hytalehq.org/"
+      ]
+    },
+    "vote": {
+      "enabled": true,
+      "messages": [
+        "&a[Vote] &fVote for rewards: &2https://hytalehq.org/",
+        "&a[Vote] &fHelp us grow! Vote: &2https://hytalehq.org/",
+        "&a[Vote] &fEarn gems by voting: &2https://hytalehq.org/",
+        "&a[Vote] &fVote daily at &2https://hytalehq.org/",
+        "&a[Vote] &fSupport the server by voting! &2https://hytalehq.org/"
+      ]
+    }
+  },
+  "placeholders": {
+    "discord_link": "https://discord.gg/hytalehq",
+    "store_link": "https://hytalehq.org/",
+    "vote_link": "https://hytalehq.org/"
+  },
+  "formatting": {
+    "prefix": "[Server] ",
+    "clickableLinks": true
+  }
+}

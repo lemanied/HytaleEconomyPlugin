@@ -1,0 +1,148 @@
+{
+  "version": "2.1.0",
+  "debugMode": false,
+  "currency": {
+    "name": "Coins",
+    "symbol": "$",
+    "decimalPlaces": 0
+  },
+  "premiumCurrency": {
+    "enabled": true,
+    "name": "Gems",
+    "namePlural": "Gems",
+    "passiveRewardsEnabled": true,
+    "passiveRewardAmount": 1,
+    "passiveRewardIntervalMinutes": 10
+  },
+  "ranks": {
+    "default": {
+      "permission": "hytalehq.economy.default",
+      "prefix": "[Traveler]",
+      "maxAuctionSlots": 3,
+      "maxPlayerShopSlots": 3,
+      "auctionFeePercentage": 5.0,
+      "playerShopSetupFee": 1000.0,
+      "playerShopFeePerItem": 10.0
+    },
+    "vip": {
+      "permission": "hytalehq.economy.vip",
+      "prefix": "[VIP]",
+      "maxPlayerShopSlots": 30,
+      "auctionFeePercentage": 4.0,
+      "playerShopSetupFee": 500.0,
+      "playerShopFeePerItem": 5.0
+    },
+    "vipplus": {
+      "permission": "hytalehq.economy.vipplus",
+      "prefix": "[VIP+]",
+      "maxAuctionSlots": 5,
+      "maxPlayerShopSlots": 30,
+      "auctionFeePercentage": 3.5,
+      "playerShopSetupFee": 500.0,
+      "playerShopFeePerItem": 5.0
+    },
+    "mvp": {
+      "permission": "hytalehq.economy.mvp",
+      "prefix": "[MVP]",
+      "maxAuctionSlots": 8,
+      "maxPlayerShopSlots": 30,
+      "auctionFeePercentage": 2.5,
+      "playerShopSetupFee": 500.0,
+      "playerShopFeePerItem": 5.0
+    },
+    "mvpplus": {
+      "permission": "hytalehq.economy.mvpplus",
+      "prefix": "[MVP+]",
+      "maxAuctionSlots": 10,
+      "maxPlayerShopSlots": 30,
+      "auctionFeePercentage": 1.0,
+      "playerShopSetupFee": 500.0,
+      "playerShopFeePerItem": 5.0
+    },
+    "hq": {
+      "permission": "hytalehq.economy.hq",
+      "prefix": "[HQ]",
+      "maxAuctionSlots": 15,
+      "maxPlayerShopSlots": 30,
+      "auctionFeePercentage": 0.0,
+      "playerShopSetupFee": 500.0,
+      "playerShopFeePerItem": 5.0
+    },
+    "hqplus": {
+      "permission": "hytalehq.economy.hqplus",
+      "prefix": "[HQ+]",
+      "maxAuctionSlots": 20,
+      "maxPlayerShopSlots": 30,
+      "auctionFeePercentage": 0.0,
+      "playerShopSetupFee": 500.0,
+      "playerShopFeePerItem": 5.0
+    },
+    "moderator": {
+      "permission": "hytalehq.economy.moderator",
+      "prefix": "[Moderator]",
+      "maxAuctionSlots": 20,
+      "maxPlayerShopSlots": 30,
+      "auctionFeePercentage": 0.0,
+      "playerShopSetupFee": 500.0,
+      "playerShopFeePerItem": 5.0
+    },
+    "manager": {
+      "permission": "hytalehq.economy.manager",
+      "prefix": "[Manager]",
+      "maxAuctionSlots": 20,
+      "maxPlayerShopSlots": 30,
+      "auctionFeePercentage": 0.0,
+      "playerShopSetupFee": 500.0,
+      "playerShopFeePerItem": 5.0
+    },
+    "dev": {
+      "permission": "hytalehq.economy.dev",
+      "prefix": "[Developer]",
+      "maxAuctionSlots": 20,
+      "maxPlayerShopSlots": 30,
+      "auctionFeePercentage": 0.0,
+      "playerShopSetupFee": 500.0,
+      "playerShopFeePerItem": 5.0
+    },
+    "admin": {
+      "permission": "hytalehq.economy.admin",
+      "prefix": "[Owner]",
+      "maxAuctionSlots": 100,
+      "maxPlayerShopSlots": 500,
+      "auctionFeePercentage": 0.0,
+      "playerShopSetupFee": 0.0,
+      "playerShopFeePerItem": 0.0
+    }
+  },
+  "displayGroups": [
+    { "group": "admin", "prefix": "<white><bold>[<dark_red><bold>Owner<white><bold>] <dark_red><bold>", "priority": 5000 },
+    { "group": "dev", "prefix": "<white><bold>[<dark_purple><bold>Developer<white><bold>] <dark_purple>", "priority": 4000 },
+    { "group": "manager", "prefix": "<white><bold>[<aqua><bold>Manager<white><bold>] <aqua>", "priority": 3000 },
+    { "group": "moderator", "prefix": "<white>[<dark_aqua>Moderator<white>] ", "priority": 1000 },
+    { "group": "hqplus", "prefix": "[HQ+]", "priority": 60 },
+    { "group": "hq", "prefix": "[HQ]", "priority": 50 },
+    { "group": "mvpplus", "prefix": "[MVP+]", "priority": 40 },
+    { "group": "mvp", "prefix": "[MVP]", "priority": 30 },
+    { "group": "vipplus", "prefix": "[VIP+]", "priority": 20 },
+    { "group": "vip", "prefix": "[VIP]", "priority": 10 },
+    { "group": "default", "prefix": "[Traveler]", "priority": 1 }
+  ],
+
+  "adminShop": {
+    "enabled": true,
+    "trackAnalytics": true,
+    "categories": []
+  },
+  "auctionHouse": {
+    "enabled": true,
+    "minBidIncrement": 1,
+    "timerIntervalSeconds": 60,
+    "notificationExpireDays": 7
+  },
+  "backup": {
+    "enabled": true,
+    "backupIntervalMinutes": 30,
+    "maxBackups": 10
+  },
+  "adminUuids": []
+}

@@ -1,0 +1,149 @@
+{
+  "xpMultiplier": 1.0,
+  "announceLevel ups": true,
+  "announceMilestones": true,
+  "playtimeXpInterval": 60,
+  "playtimeXpAmount": 10,
+  "loginBonusXp": 100,
+  "dailyStreakBonus": 50,
+  "prestigeEnabled": true,
+  "prestigeRequirement": 100,
+  "skills": {
+    "combat": {
+      "enabled": true,
+      "maxLevel": 100,
+      "baseXp": 100,
+      "xpMultiplier": 1.5,
+      "displayName": "Combat",
+      "icon": "hytale:iron_sword",
+      "color": "&c"
+    },
+    "mining": {
+      "enabled": true,
+      "maxLevel": 100,
+      "baseXp": 100,
+      "xpMultiplier": 1.5,
+      "displayName": "Mining",
+      "icon": "hytale:iron_pickaxe",
+      "color": "&7"
+    },
+    "woodcutting": {
+      "enabled": true,
+      "maxLevel": 100,
+      "baseXp": 100,
+      "xpMultiplier": 1.5,
+      "displayName": "Woodcutting",
+      "icon": "hytale:iron_hatchet",
+      "color": "&6"
+    },
+    "farming": {
+      "enabled": true,
+      "maxLevel": 100,
+      "baseXp": 100,
+      "xpMultiplier": 1.5,
+      "displayName": "Farming",
+      "icon": "hytale:wheat",
+      "color": "&a"
+    },
+    "fishing": {
+      "enabled": true,
+      "maxLevel": 100,
+      "baseXp": 100,
+      "xpMultiplier": 1.5,
+      "displayName": "Fishing",
+      "icon": "hytale:fish",
+      "color": "&b"
+    },
+    "crafting": {
+      "enabled": true,
+      "maxLevel": 100,
+      "baseXp": 100,
+      "xpMultiplier": 1.5,
+      "displayName": "Crafting",
+      "icon": "hytale:workbench",
+      "color": "&e"
+    }
+  },
+  "rewards": {
+    "combat": {
+      "10": [
+        {"type": "item", "id": "hytale:iron_sword", "amount": 1},
+        {"type": "currency", "amount": 500}
+      ],
+      "25": [
+        {"type": "item", "id": "hytale:diamond", "amount": 10},
+        {"type": "currency", "amount": 2000}
+      ],
+      "50": [
+        {"type": "item", "id": "hytale:diamond_sword", "amount": 1},
+        {"type": "currency", "amount": 5000}
+      ],
+      "75": [
+        {"type": "item", "id": "hytale:emerald", "amount": 20},
+        {"type": "currency", "amount": 10000}
+      ],
+      "100": [
+        {"type": "item", "id": "hytale:thorium_ingot", "amount": 64},
+        {"type": "currency", "amount": 25000}
+      ]
+    },
+    "mining": {
+      "10": [
+        {"type": "item", "id": "hytale:iron_pickaxe", "amount": 1},
+        {"type": "currency", "amount": 500}
+      ],
+      "25": [
+        {"type": "item", "id": "hytale:diamond", "amount": 15},
+        {"type": "currency", "amount": 2000}
+      ],
+      "50": [
+        {"type": "item", "id": "hytale:diamond_pickaxe", "amount": 1},
+        {"type": "currency", "amount": 5000}
+      ],
+      "100": [
+        {"type": "item", "id": "hytale:cobalt_ingot", "amount": 64},
+        {"type": "currency", "amount": 25000}
+      ]
+    },
+    "woodcutting": {
+      "10": [
+        {"type": "item", "id": "hytale:iron_hatchet", "amount": 1},
+        {"type": "currency", "amount": 500}
+      ],
+      "50": [
+        {"type": "item", "id": "hytale:diamond_hatchet", "amount": 1},
+        {"type": "currency", "amount": 5000}
+      ]
+    },
+    "farming": {
+      "10": [
+        {"type": "item", "id": "hytale:wheat", "amount": 64},
+        {"type": "currency", "amount": 500}
+      ],
+      "50": [
+        {"type": "item", "id": "hytale:emerald", "amount": 32},
+        {"type": "currency", "amount": 5000}
+      ]
+    },
+    "fishing": {
+      "10": [
+        {"type": "item", "id": "hytale:fish", "amount": 32},
+        {"type": "currency", "amount": 500}
+      ],
+      "50": [
+        {"type": "item", "id": "hytale:diamond", "amount": 20},
+        {"type": "currency", "amount": 5000}
+      ]
+    },
+    "crafting": {
+      "10": [
+        {"type": "item", "id": "hytale:iron_ingot", "amount": 32},
+        {"type": "currency", "amount": 500}
+      ],
+      "50": [
+        {"type": "item", "id": "hytale:diamond", "amount": 25},
+        {"type": "currency", "amount": 5000}
+      ]
+    }
+  }
+}

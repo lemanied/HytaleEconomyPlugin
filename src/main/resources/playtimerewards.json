@@ -1,0 +1,49 @@
+[
+  {
+    "id": "playtime_1h",
+    "name": "First Hour",
+    "requiredMinutes": 60,
+    "items": [],
+    "premiumCurrency": 10,
+    "normalCurrency": 500
+  },
+  {
+    "id": "playtime_5h",
+    "name": "Dedicated Player",
+    "requiredMinutes": 300,
+    "items": [
+      {
+        "itemId": "hytale:iron_ingot",
+        "quantity": 10
+      }
+    ],
+    "premiumCurrency": 25,
+    "normalCurrency": 1000
+  },
+  {
+    "id": "playtime_24h",
+    "name": "Full Day",
+    "requiredMinutes": 1440,
+    "items": [
+      {
+        "itemId": "hytale:diamond",
+        "quantity": 5
+      }
+    ],
+    "premiumCurrency": 100,
+    "normalCurrency": 5000
+  },
+  {
+    "id": "playtime_100h",
+    "name": "Veteran",
+    "requiredMinutes": 6000,
+    "items": [
+      {
+        "itemId": "hytale:emerald",
+        "quantity": 10
+      }
+    ],
+    "premiumCurrency": 500,
+    "normalCurrency": 25000
+  }
+]
